@@ -1,148 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Priced Rite Landscaping & Maintenance Inc.</title>
-  <meta name="description" content="Browse our landscaping project gallery. See Priced Rite Landscaping & Maintenance Inc.’s quality work across Suffolk County, NY homes.">
-  
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" type="image/png" href="imgs/logo.webp" />
-  
-  <!-- Preconnect to improve Google Fonts loading -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <!-- Preload the Google Font, then switch rel to stylesheet -->
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" 
-    onload="this.onload=null;this.rel='stylesheet'">
-
-  <!-- Fallback for users with JS disabled -->
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap">
-  </noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Priced Rite Landscaping</title>
+  <meta name="description" content="Browse recent residential landscaping work by Priced Rite Landscaping &amp; Maintenance Inc. in Suffolk County, NY.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" type="image/webp" href="../imgs/logo.webp">
+  <script src="../scripts.js" defer></script>
 </head>
 <body>
-  <script src="scripts.js" defer></script>
-  <!-- Header Section -->
   <header>
-    <div class="logo">
-        <a href="/"><img src="imgs/logo.webp" alt="Logo" loading="lazy" height="100px" width="auto" /></a>
-      </div>
-    <nav>
-        <a href="/" class="nav-link">Home</a>
-        <a href="/about-us/" class="nav-link">About</a>
-        <a href="/gallery/" class="nav-link active">Gallery</a>
-        
-        <!-- No class here -->
-        <a href="https://www.instagram.com/pricedritelandscaping/">
-          <img src="imgs/insta.webp" alt="Instagram" style="height: 20px;">
-        </a>
-        
-        <!-- No class here -->
-        <a href="/contact-us/" class="btn-see-work">Contact Us</a>
-      </nav>
+    <div class="logo"><a href="/" aria-label="Priced Rite Landscaping home"><img src="../imgs/logo.webp" alt="Priced Rite Landscaping &amp; Maintenance" width="200" height="80"></a></div>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span></button>
+    <nav aria-label="Primary navigation">
+      <a href="/" class="nav-link">Home</a><a href="/about-us/" class="nav-link">About</a><a href="/gallery/" class="nav-link active">Gallery</a>
+      <a class="instagram-link" href="https://www.instagram.com/pricedritelandscaping/" target="_blank" rel="noopener" aria-label="Priced Rite Landscaping on Instagram"><img src="../imgs/insta.webp" alt=""></a><a href="/contact-us/" class="btn-see-work">Free Estimate</a>
+    </nav>
   </header>
-
   <main>
-  <!-- Gallery Section -->
-  <section class="gallery-section">
-    <h1 class="gallery-title">Gallery</h1>
-    <div class="gallery-container">
-      
-      <div class="gallery-item">
-        <img src="imgs/house1.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
+    <section class="gallery-section">
+      <p class="eyebrow" style="text-align:center">Our Work</p>
+      <h1 class="gallery-title">Gallery</h1>
+      <p class="gallery-intro">Browse a selection of our weekly maintenance work.</p>
+      <div class="gallery-container">
+        <div class="gallery-item"><img src="../imgs/house1.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house2.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house3.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house4.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house5.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house6.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house7.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house8.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house9.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house10.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house11.webp" alt="Weekly maintenance project" loading="lazy"></div>
+        <div class="gallery-item"><img src="../imgs/house12.webp" alt="Weekly maintenance project" loading="lazy"></div>
       </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house2.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house3.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house4.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house5.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house6.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house7.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house8.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house9.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house10.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house11.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <div class="gallery-item">
-        <img src="imgs/house12.webp" alt="Weekly Maintenance" loading="lazy" onclick="openLightbox(this)"/>
-        <p>Weekly Maintenance</p>
-      </div>
-
-      <!-- Add more items as needed! -->
-
-    </div>
-  </section>
+    </section>
   </main>
-
-  <!-- Footer Section -->
-  <footer>
-    <div class="footer-section">
-      <h4>Priced Rite Landscaping & Maintenance Inc.</h4>
-      <p>P.O. Box 1208<br>
-        Medford, NY 11763<br>
-        (631) 730-3884<br>
-        <a href="mailto:pricedritelandscaping@gmail.com">pricedritelandscaping@gmail.com</a>
-      </p>
-    </div>
-    <div class="footer-section">
-      <h4>Pages</h4>
-      <p><a href="/">Home</a><br>
-        <a href="/about-us/">About</a><br>
-        <a href="/gallery/">Gallery</a><br>
-        <a href="/contact-us/">Contact Us</a>
-      </p>
-    </div>
-  </footer>
-
-  <div class="site-credit">
-    <p>Created by <a href="https://damraunetwork.com/" target="_blank">Jordan Damrau</a></p>
-  </div>
-
-  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-    <img id="lightbox-img" src="" alt="Expanded Image" />
-  </div>
-
+  <footer><div class="footer-section"><h4>Priced Rite Landscaping &amp; Maintenance Inc.</h4><p>P.O. Box 1208<br>Medford, NY 11763<br><a href="tel:+16317303884">(631) 730-3884</a><br><a href="mailto:pricedritelandscaping@gmail.com">pricedritelandscaping@gmail.com</a></p></div><div class="footer-section"><h4>Explore</h4><p><a href="/">Home</a><br><a href="/about-us/">About</a><br><a href="/gallery/">Gallery</a><br><a href="/contact-us/">Contact Us</a></p></div></footer>
+  <div class="site-credit"><p>Created by <a href="https://damraunetwork.com/" target="_blank" rel="noopener">Jordan Damrau</a></p></div>
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded project photo"><button class="lightbox-close" type="button" aria-label="Close image">×</button><img id="lightbox-img" src="" alt=""></div>
 </body>
 </html>
